@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CyberShield | Emerging Cybersecurity Threats</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#06121f;
+color:white;
+line-height:1.8;
+
+}
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#081826;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 0 15px cyan;
+z-index:1000;
+
+}
+
+.logo{
+
+font-size:32px;
+font-weight:bold;
+color:#00e5ff;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#00e5ff;
+
+}
+
+.hero{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:30px;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+background-position:center;
+
+}
+
+.hero h1{
+
+font-size:65px;
+color:#00e5ff;
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:22px;
+max-width:900px;
+
+}
+
+.btn{
+
+margin-top:40px;
+padding:15px 40px;
+background:#00e5ff;
+color:black;
+font-size:20px;
+font-weight:bold;
+border:none;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.05);
+
+}
+
+section{
+
+padding:100px 8%;
+
+}
+
+.section-title{
+
+text-align:center;
+font-size:45px;
+color:#00e5ff;
+margin-bottom:50px;
+
+}
+
+.card{
+
+background:#0b2236;
+padding:30px;
+border-radius:15px;
+margin-bottom:30px;
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 0 25px cyan;
+
+}
+
+.card h2{
+
+color:#00e5ff;
+margin-bottom:15px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+CyberShield
+
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#ai">AI</a>
+
+<a href="#deepfake">Deepfake</a>
+
+<a href="#supply">Supply Chain</a>
+
+<a href="#iot">IoT</a>
+
+<a href="#quantum">Quantum</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<h1>
+
+CyberShield
+
+</h1>
+
+<p>
+
+Emerging Cybersecurity Threats & Vulnerabilities
+
+Learn about Artificial Intelligence, Deepfakes,
+Supply Chain Attacks,
+IoT Security,
+and Quantum Readiness.
+
+</p>
+
+<button class="btn">
+
+Explore
+
+</button>
+
+</section>
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+<h1 class="section-title">About CyberShield</h1>
+
+<div class="card">
+
+<h2>Our Mission</h2>
+
+<p>
+
+CyberShield is an educational cybersecurity website created to
+spread awareness about modern cyber threats and vulnerabilities.
+It explains the latest attack techniques and provides practical
+security tips to help individuals and organizations stay protected.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Objectives</h2>
+
+<p>
+
+✔ Educate users about emerging cyber threats.<br><br>
+
+✔ Promote safe online practices.<br><br>
+
+✔ Explain modern security technologies.<br><br>
+
+✔ Encourage cybersecurity awareness among students and professionals.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= AI & MACHINE LEARNING ================= -->
+
+<section id="ai">
+
+<h1 class="section-title">🤖 AI & Machine Learning</h1>
+
+<div class="card">
+
+<h2>AI in Cybersecurity</h2>
+
+<p>
+
+Artificial Intelligence (AI) helps detect cyber threats,
+analyze huge amounts of security data, identify suspicious
+activities, and automatically respond to attacks in real time.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Dark AI</h2>
+
+<p>
+
+Cybercriminals are also using AI to create phishing emails,
+generate malware, crack passwords, and launch automated attacks,
+making cyber threats more sophisticated than ever.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Advantages of AI Security</h2>
+
+<p>
+
+✔ Real-Time Threat Detection<br><br>
+
+✔ Malware Analysis<br><br>
+
+✔ Automated Incident Response<br><br>
+
+✔ Predictive Threat Intelligence<br><br>
+
+✔ 24/7 Network Monitoring
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= DEEPFAKES ================= -->
+
+<section id="deepfake">
+
+<h1 class="section-title">🎭 Deepfakes & Identity Deception</h1>
+
+<div class="card">
+
+<h2>What are Deepfakes?</h2>
+
+<p>
+
+Deepfakes are AI-generated fake videos, images and voice recordings
+that look extremely realistic. They can be used for misinformation,
+identity theft and financial fraud.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Business Email Compromise (BEC)</h2>
+
+<p>
+
+Attackers may clone a CEO's or manager's voice using AI and trick
+employees into sending money or confidential information.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>How to Stay Safe</h2>
+
+<p>
+
+✔ Verify requests before making payments.<br><br>
+
+✔ Enable Multi-Factor Authentication (MFA).<br><br>
+
+✔ Be cautious of unexpected voice or video messages.
+
+</p>
+
+</div>
+
+</section>
+<!-- ================= SUPPLY CHAIN ATTACKS ================= -->
+
+<section id="supply">
+
+<h1 class="section-title">🔗 Supply Chain Attacks</h1>
+
+<div class="card">
+
+<h2>What is a Supply Chain Attack?</h2>
+
+<p>
+
+A supply chain attack targets trusted software vendors,
+third-party suppliers, or open-source libraries. Once a trusted
+vendor is compromised, attackers can spread malware to thousands
+of users through legitimate software updates.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Real World Risks</h2>
+
+<p>
+
+✔ Compromised software updates<br><br>
+
+✔ Malicious open-source packages<br><br>
+
+✔ Third-party vendor compromise<br><br>
+
+✔ Stolen developer credentials
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Prevention</h2>
+
+<p>
+
+✔ Verify software integrity before installation.<br><br>
+
+✔ Audit third-party vendors regularly.<br><br>
+
+✔ Use Zero Trust Architecture.<br><br>
+
+✔ Monitor software dependencies continuously.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= IoT & EDGE SECURITY ================= -->
+
+<section id="iot">
+
+<h1 class="section-title">🌐 IoT & Edge Security</h1>
+
+<div class="card">
+
+<h2>Internet of Things (IoT)</h2>
+
+<p>
+
+IoT includes smart home devices, security cameras,
+medical equipment, industrial sensors, wearable devices,
+and smart appliances connected to the Internet.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Security Challenges</h2>
+
+<p>
+
+Many IoT devices have weak passwords, outdated firmware,
+and poor security configurations, making them vulnerable
+to hackers and botnet attacks.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Best Practices</h2>
+
+<p>
+
+✔ Change default passwords.<br><br>
+
+✔ Keep firmware updated.<br><br>
+
+✔ Enable device encryption.<br><br>
+
+✔ Disable unused services.<br><br>
+
+✔ Use secure Wi-Fi networks.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= QUANTUM READINESS ================= -->
+
+<section id="quantum">
+
+<h1 class="section-title">⚛️ Quantum Readiness</h1>
+
+<div class="card">
+
+<h2>What is Quantum Computing?</h2>
+
+<p>
+
+Quantum computers solve certain mathematical problems
+much faster than traditional computers. While this
+technology brings innovation, it also threatens current
+encryption standards.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Q-Day</h2>
+
+<p>
+
+Q-Day refers to the future point when quantum computers
+become powerful enough to break widely used encryption
+algorithms such as RSA and ECC.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Preparing for the Future</h2>
+
+<p>
+
+✔ Post-Quantum Cryptography<br><br>
+
+✔ Strong Encryption Standards<br><br>
+
+✔ Security Research<br><br>
+
+✔ Continuous Risk Assessment
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= CYBERSECURITY STATISTICS ================= -->
+
+<section id="statistics">
+
+<h1 class="section-title">📊 Cybersecurity Statistics</h1>
+
+<div style="display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;">
+
+<div class="card" style="text-align:center;">
+
+<h2>95%</h2>
+
+<p>Cyber attacks begin with phishing or human error.</p>
+
+</div>
+
+<div class="card" style="text-align:center;">
+
+<h2>70%</h2>
+
+<p>Organizations experience ransomware attempts yearly.</p>
+
+</div>
+
+<div class="card" style="text-align:center;">
+
+<h2>24/7</h2>
+
+<p>Continuous monitoring is essential for cyber defense.</p>
+
+</div>
+
+<div class="card" style="text-align:center;">
+
+<h2>2030+</h2>
+
+<p>Organizations are preparing for quantum-safe encryption.</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= LATEST CYBER NEWS ================= -->
+
+<section id="news">
+
+<h1 class="section-title">📰 Latest Cybersecurity News</h1>
+
+<div class="card">
+
+<h2>🤖 AI-Powered Threat Detection</h2>
+
+<p>
+
+Artificial Intelligence is helping organizations detect
+cyber threats faster by analyzing millions of security logs
+and identifying suspicious behavior in real time.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎭 Rise of Deepfake Attacks</h2>
+
+<p>
+
+Deepfake technology is being used to create fake voices
+and videos that can deceive employees into revealing
+confidential information or transferring money.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>☁️ Cloud Security</h2>
+
+<p>
+
+As more companies move to cloud computing,
+protecting cloud infrastructure has become one of the
+biggest cybersecurity priorities.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= CYBER SAFETY TIPS ================= -->
+
+<section id="tips">
+
+<h1 class="section-title">🛡 Cyber Safety Tips</h1>
+
+<div class="card">
+
+<ul style="font-size:18px;line-height:2;">
+
+<li>✔ Use strong and unique passwords.</li>
+
+<li>✔ Enable Multi-Factor Authentication (MFA).</li>
+
+<li>✔ Keep software and operating systems updated.</li>
+
+<li>✔ Never click unknown email links.</li>
+
+<li>✔ Backup important files regularly.</li>
+
+<li>✔ Install trusted antivirus software.</li>
+
+<li>✔ Use secure Wi-Fi connections.</li>
+
+<li>✔ Monitor your online accounts regularly.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section id="faq">
+
+<h1 class="section-title">❓ Frequently Asked Questions</h1>
+
+<div class="card">
+
+<h2>What is Cybersecurity?</h2>
+
+<p>
+
+Cybersecurity is the practice of protecting computers,
+networks, applications and data from cyber attacks.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Why are Deepfakes dangerous?</h2>
+
+<p>
+
+Deepfakes can impersonate real people, making them useful
+for fraud, identity theft and misinformation campaigns.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>What is Zero Trust?</h2>
+
+<p>
+
+Zero Trust is a security model that verifies every user
+and device before allowing access to systems.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<h1 class="section-title">📞 Contact Us</h1>
+
+<div class="card">
+
+<form>
+
+<input type="text"
+placeholder="Full Name"
+style="width:100%;padding:15px;margin-bottom:15px;border:none;border-radius:10px;font-size:16px;">
+
+<input type="email"
+placeholder="Email Address"
+style="width:100%;padding:15px;margin-bottom:15px;border:none;border-radius:10px;font-size:16px;">
+
+<input type="text"
+placeholder="Subject"
+style="width:100%;padding:15px;margin-bottom:15px;border:none;border-radius:10px;font-size:16px;">
+
+<textarea
+placeholder="Write your message..."
+style="width:100%;height:180px;padding:15px;border:none;border-radius:10px;font-size:16px;"></textarea>
+
+<br><br>
+
+<button class="btn" type="button">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+<!-- ================= ABOUT DEVELOPER ================= -->
+
+<section id="developer">
+
+<h1 class="section-title">👨‍💻 About This Project</h1>
+
+<div class="card">
+
+<h2>CyberShield</h2>
+
+<p>
+
+CyberShield is a cybersecurity awareness website developed as
+an educational project. It provides information about emerging
+cyber threats, modern security technologies, and best practices
+to help users stay safe online.
+
+The website demonstrates modern web design using only HTML,
+CSS, and JavaScript in a single file.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer style="background:#081826;padding:50px 8%;margin-top:50px;">
+
+<div style="display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;">
+
+<div>
+
+<h2 style="color:#00e5ff;">CyberShield</h2>
+
+<p>
+
+Stay informed about the latest cybersecurity threats,
+security awareness, and digital safety practices.
+
+</p>
+
+</div>
+
+<div>
+
+<h2 style="color:#00e5ff;">Quick Links</h2>
+
+<p>Home</p>
+
+<p>About</p>
+
+<p>AI</p>
+
+<p>Deepfakes</p>
+
+<p>IoT</p>
+
+<p>Contact</p>
+
+</div>
+
+<div>
+
+<h2 style="color:#00e5ff;">Cyber Tips</h2>
+
+<p>✔ Use Strong Passwords</p>
+
+<p>✔ Enable MFA</p>
+
+<p>✔ Keep Software Updated</p>
+
+<p>✔ Never Share OTPs</p>
+
+<p>✔ Beware of Phishing Emails</p>
+
+</div>
+
+</div>
+
+<hr style="margin:30px 0;border:1px solid #1f3f55;">
+
+<p style="text-align:center;">
+
+© 2026 CyberShield | Emerging Cybersecurity Threats & Vulnerabilities
+
+</p>
+
+</footer>
+
+<script>
+
+// Explore Button
+
+document.querySelector(".btn").addEventListener("click",function(){
+
+document.getElementById("about").scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+});
+
+// Card Hover Animation
+
+const cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+card.addEventListener("mouseenter",()=>{
+
+card.style.transform="translateY(-10px)";
+card.style.boxShadow="0 0 25px cyan";
+
+});
+
+card.addEventListener("mouseleave",()=>{
+
+card.style.transform="translateY(0px)";
+card.style.boxShadow="none";
+
+});
+
+});
+
+// Contact Button
+
+const buttons=document.querySelectorAll(".btn");
+
+buttons.forEach(btn=>{
+
+btn.addEventListener("click",function(){
+
+if(this.innerHTML.includes("Send")){
+
+alert("Thank you! Your message has been received.");
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+
+</html>
